@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: wheat;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* keep header layout clean but simple */
+header {
+  background-color: white;
+  text-align: center;
+  padding: 15px 25px;
+  border-bottom: 1px solid white;
+}
+
+header img {
+  width: 70px; /* smaller logo */
+  vertical-align: middle;
+  border-radius: 10px;
+}
+
+header h1 {
+  display: inline-block;
+  margin-left: 10px;
+  font-size: 24px;
+  color: black;
+  vertical-align: middle;
+}
+
+/* content below header */
+h2 {
+  color: black;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+img {
+  width: 260px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: block;
+  margin: 0 auto;
+}
+
+button {
+  background-color: orange;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+  background-color: orange;
+}

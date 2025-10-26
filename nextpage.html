@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Pawpals - Adopt a Pet</title>
+</head>
+
+<body>
+  <header>
+    <img src="pawpals.jpg" alt="Pawpals Logo">
+    <h1>Pawpals</h1>
+  </header>
+  <hr>
+
+  <h2>Meet your new Best Buddy!</h2>
+  <img src="Moon.png" alt="dog" width="300"><br>
+  <p>Name: Moon</p>
+  <p>Breed: Schweenie</p>
+  <p>Age: 1year</p>
+  <p>Personality: Playful,Friendly, And Loves to hugs</p>
+
+  <button onclick="adoptPet()">Adopt Me!🐱</button>
+
+  <p id="message"></p>
+  <!--css link-->
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    function adoptPet() {
+      document.getElementById("message").innerText = " Thank you for adopting! Your new furry friend is waiting for you!"
+    }
+  </script>
+</body>
+
+</html>
